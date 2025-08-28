@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hello, 
+My GitHub didn't work, so I had to make a new account, I'm sorry if your seeing this Mrs Waddel, but I needed a new account cause the one I used in class did not work sadly, I like volleyball, muisic, the gym, and i speak spanish 
+Thank you for your understanding 
 
 <!--
 **SamuelEliasH0529/SamuelEliasH0529** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
